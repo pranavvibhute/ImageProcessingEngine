@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Coding\C++\Projects\Image_Processing_Engine\ImageProcessingEngine\build\CMakeFiles\0731d98d7e3ef9168d0965b7aee691f5\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{3EE8FCEA-3306-3185-A684-7B5B599B9240}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

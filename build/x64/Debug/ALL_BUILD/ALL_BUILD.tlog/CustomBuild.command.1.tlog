@@ -1,0 +1,10 @@
+^D:\CODING\C++\PROJECTS\IMAGE_PROCESSING_ENGINE\IMAGEPROCESSINGENGINE\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/Coding/C++/Projects/Image_Processing_Engine/ImageProcessingEngine -BD:/Coding/C++/Projects/Image_Processing_Engine/ImageProcessingEngine/build --check-stamp-file D:/Coding/C++/Projects/Image_Processing_Engine/ImageProcessingEngine/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

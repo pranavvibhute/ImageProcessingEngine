@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "ImagePro.0a6b2c45\\x64\\Debug\\ImageProcessingEngine.obj",
+            "outputs": [
+                "ImagePro.0a6b2c45\\x64\\Debug\\ImageProcessingEngine.cpp.obj.dt.module.json",
+                "ImagePro.0a6b2c45\\x64\\Debug\\ImageProcessingEngine.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
