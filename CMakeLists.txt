@@ -14,6 +14,7 @@ add_executable(
     src/Image.cpp 
     src/ImageProcessor.cpp
     src/ImageIO.cpp
+    src/Convolution.cpp
 )
 
 target_include_directories(

@@ -376,6 +376,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     <ClCompile Include="D:\Coding\C++\Projects\Image_Processing_Engine\ImageProcessingEngine\src\Image.cpp" />
     <ClCompile Include="D:\Coding\C++\Projects\Image_Processing_Engine\ImageProcessingEngine\src\ImageProcessor.cpp" />
     <ClCompile Include="D:\Coding\C++\Projects\Image_Processing_Engine\ImageProcessingEngine\src\ImageIO.cpp" />
+    <ClCompile Include="D:\Coding\C++\Projects\Image_Processing_Engine\ImageProcessingEngine\src\Convolution.cpp" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>
