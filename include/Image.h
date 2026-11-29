@@ -21,4 +21,6 @@ class Image{
 
         uint8_t& at(int x, int y, int channel);
         const uint8_t& at(int x, int y, int channel) const;
+        uint8_t* data();
+        const uint8_t* data() const;
 };

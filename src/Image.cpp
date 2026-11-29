@@ -38,3 +38,11 @@ const uint8_t& Image::at(int x, int y, int channel) const {
 
     return pixels[index];
 }
+
+uint8_t* Image::data(){
+    return pixels.data();
+}
+
+const uint8_t* Image::data() const{
+    return pixels.data();
+}
